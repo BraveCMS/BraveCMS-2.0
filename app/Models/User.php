@@ -23,7 +23,9 @@ class User extends Authenticatable
     'last_name',
     'email',
     'password',
-    'active'
+    'active',
+    'google_id',
+    'facebook_id'
   ];
 
   /**
